@@ -1,1 +1,2 @@
 Broad-spectrum antiviral drugs acting on RdRp may block viral replication of different RNA viruses. In this project we design and synthesize potent RdRp-targeting compounds and drug candidates against SARS-CoV-2.
+You can read more about this project [here](https://github.com/HadiaAmahli/SARS-CoV2-RdRp/wiki)
