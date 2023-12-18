@@ -13,3 +13,5 @@ See [here](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/
 
 **Reproducible IC50 Data** showed that the analogue RA-0002864-01 of the original hit RA-0002341-01 showed inactive : 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/assets/133207721/20922811-08ae-4060-80c5-928d6491956f)
+
+[received 13122023-UNC_Brown_p7_IC50_231212_v1.pptx](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/files/13706178/received.13122023-UNC_Brown_p7_IC50_231212_v1.pptx)
