@@ -8,9 +8,6 @@
 
 [[SARS-CoV2-RdRp]]
 
-[[Protein Production]]
-
-
 ### Structure-Activity Relationships
 
 [[What is Known]]
