@@ -6,9 +6,10 @@ We have ordered the 12 commercially available analogs and designed the plan to r
 ![Purchased and synthetic analogs-](https://github.com/HadiaAmahli/SARS-CoV2-RdRp/assets/133207721/55d85cec-f48a-475b-bc20-64d59dff586c
 
 
-**Reproducible IC50 Data** showed that the analogue RA-0002864-01 of the original hit RA-0002341-01 showed inactive : 
-![image](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/assets/133207721/20922811-08ae-4060-80c5-928d6491956f)
-
 **For the original hit RA-002341-01:**
 Only one analogue was purchased as most of other analogues (6 analogues) were not commercially available, the synthetic scheme has been designed and we will start the chemistry in 2024.
 See [here](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/issues/2#issuecomment-1824704971)
+
+
+**Reproducible IC50 Data** showed that the analogue RA-0002864-01 of the original hit RA-0002341-01 showed inactive : 
+![image](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/assets/133207721/20922811-08ae-4060-80c5-928d6491956f)
