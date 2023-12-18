@@ -1,0 +1,1 @@
+[Mathias 80 hits with structures (no acivtities against other viruses).xlsx](https://github.com/HadiaAmahli/SARS-CoV2-RdRp/files/13182440/Mathias.80.hits.with.structures.no.acivtities.against.other.viruses.xlsx)
