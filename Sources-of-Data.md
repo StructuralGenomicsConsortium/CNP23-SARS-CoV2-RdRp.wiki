@@ -5,3 +5,6 @@
 
 
 [received 13122023-UNC_Brown_p7_IC50_231212_v1.pptx](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/files/13706187/received.13122023-UNC_Brown_p7_IC50_231212_v1.pptx)
+
+
+All the purchased analogues of the original hit: RA-0002308-01 were tested in Jim Sacchettini lab in Dec. 2023 by Xuelin Bian, see [here](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/files/13888457/Dose.response.plot-RA-0002308-CDD.Excel.Export.-.2024-01-02_AViDD2177_Anwar.1.xlsx).
