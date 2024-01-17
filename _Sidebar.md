@@ -10,7 +10,6 @@
 
 ### Structure-Activity Relationships
 
-[[What is Known]]
 
 [[Biological Data Not Yet Incorporated into this Wiki]]
 
