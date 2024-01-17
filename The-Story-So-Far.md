@@ -8,8 +8,15 @@ We have ordered the 12 commercially available analogues and designed the plan to
 
 
 
-**For the original hit RA-002341-01:**
-Only one analogue was purchased as most of other analogues (6 analogues) were not commercially available, the synthetic scheme has been designed and we will start the chemistry in 2024.
+**For the original hit RA-0002341-01:**
+10 analogues have been purchased by the UNC (University of North Carolina) as the 1st step to explore the possible SAR of the original hit, the structure of these analogues is as following:
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/assets/133207721/22159e86-1178-4c78-b6ff-e502be2b3c3f)
+
+From the last group of analogues, RA-0002864-01 was the most active analogue.
+
+We were looking further to explore more potent analogues of the original hit RA-0002341-01, however there is a limited number of analogues share the same scaffold that's why only one analogue was purchased as most of other analogues (6 analogues) were not commercially available, the synthetic scheme has been designed and we will start the chemistry in 2024.
+
 See [here](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/issues/2#issuecomment-1824704971)
 
 
