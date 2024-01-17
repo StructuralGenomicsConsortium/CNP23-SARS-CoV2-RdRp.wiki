@@ -11,7 +11,7 @@ We have ordered the 12 commercially available analogues and designed the plan to
 **For the original hit RA-0002341-01:**
 10 analogues have been purchased by the UNC (University of North Carolina) as the 1st step to explore the possible SAR of the original hit, the structure of these analogues is as following:
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/assets/133207721/22159e86-1178-4c78-b6ff-e502be2b3c3f)
+![image](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/assets/133207721/6632dafc-ea39-4357-92b4-2f4862ea60ab)
 
 From the last group of analogues, RA-0002864-01 was the most active analogue.
 
