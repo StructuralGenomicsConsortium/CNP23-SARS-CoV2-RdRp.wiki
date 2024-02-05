@@ -26,4 +26,6 @@ See [here](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/
 [received 13122023-UNC_Brown_p7_IC50_231212_v1.pptx](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/files/13706178/received.13122023-UNC_Brown_p7_IC50_231212_v1.pptx)
 
 
-Regarding the original hit: RA-0010958 which showed reactive, the gel-based data showed no inhibition activity for this compound as well as instability has been noticed for this compound when it was left at room temperature (was fuming at RT) that's why we decided to to keep this aside [Here is the close issue which explain the work that have been done for this hit](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/issues/1) and work on the other series RA-0002308-01 and RA_002341-01. 
+Regarding the original hit: RA-0010958 which showed reactive, the gel-based data showed no inhibition activity for this compound as well as instability has been noticed for this compound when it was left at room temperature (was fuming at RT) that's why we decided to to keep this aside [Here is the closed issue which explain the work that have been done for this hit](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/issues/1) and work on the other series RA-0002308-01 and RA_002341-01.
+
+ 
