@@ -1,7 +1,7 @@
 Broad-spectrum antiviral drugs acting on RdRp may block viral replication of different RNA viruses. In this project we design and synthesize potent RdRp-targeting compounds and drug candidates against SARS-CoV-2.
 
 
-**For the RA-0002308-01 original hit: **
+**For the RA-0002308-01 original hit:**
 We have ordered the 12 commercially available analogues and designed the plan to re-synthesize the original hit RA-0002308-01 and we're still waiting for the chemicals to start the chemistry as following:
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/assets/133207721/178a9141-9f50-497c-aeff-f0265e210894)
