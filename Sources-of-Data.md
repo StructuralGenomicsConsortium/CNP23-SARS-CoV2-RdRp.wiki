@@ -55,3 +55,4 @@ All the purchased analogues of the original hit: RA-0002308-01 were tested in Ji
 [UNC_Brown=p7=45+12_231003.pptx](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/files/13938322/UNC_Brown.p7.45%2B12_231003.pptx)
 
 [Cherry-Antiviral-SARS2-Protocol.docx](https://github.com/StructuralGenomicsConsortium/CNP23-SARS-CoV2-RdRp/files/13938357/Cherry-Antiviral-SARS2-Protocol.docx)
+[Egor results-RA-2723 analogues-240527_UNC_UCL-London_vS (1).pptx](https://github.com/user-attachments/files/15788677/Egor.results-RA-2723.analogues-240527_UNC_UCL-London_vS.1.pptx)
